@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">DrinksApplication</string>
+    <string name="welcome_message">Refreshment at your fingertips.</string>
+    <string name="welcome_image_desc">Welcome Image</string>
+</resources>
